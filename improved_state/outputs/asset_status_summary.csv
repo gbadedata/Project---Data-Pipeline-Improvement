@@ -1,0 +1,6 @@
+extracted_at,region,meter_type,status,asset_count
+2026-01-31 13:13:02,East,ELEC,ACTIVE,2
+2026-01-31 13:13:02,East,GAS,ACTIVE,1
+2026-01-31 13:13:02,London,ELEC,ACTIVE,1
+2026-01-31 13:13:02,North,ELEC,REMOVED,1
+2026-01-31 13:13:02,South,GAS,ACTIVE,1
